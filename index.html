@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TSistemas | Sistema de facturación y gestión</title>
+  <meta name="description" content="Soy Tatiana, analista de sistemas. Implementación y puesta en marcha de facturación, stock y reportes para negocios en Argentina. Pagás por Mercado Pago y coordinamos activación." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand__chip">
+          <img src="img/5125318872893426798.jpg" alt="TSistemas" />
+        </span>
+        <span class="brand__name">TSistemas</span>
+      </a>
+
+      <nav class="nav nav--desktop" aria-label="Navegación principal">
+        <a href="#servicios">¿Qué hago?</a>
+        <a href="#solucion">Solución</a>
+        <a href="#proceso">¿Cómo trabajo?</a>
+        <a href="#planes">Planes</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="btn btn--ghost hide-mobile" href="#planes">Ver planes</a>
+        <a class="btn btn--primary hide-mobile"
+           href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20los%20planes%20de%20TSistemas"
+           target="_blank" rel="noopener">WhatsApp</a>
+
+        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobileMenu" id="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#servicios" class="mobileMenu__link">¿Qué hago?</a>
+        <a href="#solucion" class="mobileMenu__link">Solución</a>
+        <a href="#proceso" class="mobileMenu__link">¿Cómo trabajo?</a>
+        <a href="#planes" class="mobileMenu__link">Planes</a>
+        <a href="#faq" class="mobileMenu__link">FAQ</a>
+        <a href="#contacto" class="mobileMenu__link">Contacto</a>
+
+        <div class="mobileMenu__cta">
+          <a class="btn btn--primary btn--full" href="#planes">Ver planes</a>
+          <a class="btn btn--ghost btn--full"
+             href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20TSistemas"
+             target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay" hidden></div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="pill">Sistemas</div>
+
+          <h1 class="hero__title">
+            Ordená tu negocio y ganá control desde el primer día.
+          </h1>
+
+          <p class="hero__lead">
+            Soy <strong>Tatiana, analista de sistemas</strong> y en <strong>TSistemas</strong> me encargo de la puesta en marcha:
+            configuración, carga base y guía para que empieces a operar con un flujo claro.
+            La idea es simple: <strong>dejar de improvisar</strong> y empezar a trabajar con información real.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#planes">Pagar y activar</a>
+            <a class="btn btn--ghost" href="#servicios">Ver qué incluye</a>
+          </div>
+
+          <ul class="hero__bullets">
+            <li>Pagás por Mercado Pago</li>
+            <li>Me enviás el comprobante</li>
+            <li>Coordinamos activación y arranque</li>
+          </ul>
+
+          <div class="miniTrust">
+            <span>Soporte por WhatsApp</span>
+            <span>Proceso claro</span>
+            <span>Implementación real</span>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal">
+          <div class="cardTop">
+            <div class="badge">Rápido</div>
+            <h3>Checklist de activación</h3>
+            <p class="muted">Qué hacemos después del pago.</p>
+          </div>
+
+          <div class="cardBody">
+            <div class="kpi"><span>1) Confirmación</span><strong>Pago MP</strong></div>
+            <div class="kpi"><span>2) Setup</span><strong>Configuración</strong></div>
+            <div class="kpi"><span>3) Arranque</span><strong>Guía + soporte</strong></div>
+
+            <a class="btn btn--primary btn--full"
+               href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20coordinar%20la%20activaci%C3%B3n%20de%20TSistemas"
+               target="_blank" rel="noopener">Coordinar activación</a>
+
+            <a class="link" href="mailto:tatuusosaa06@gmail.com">o escribir por email</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Problemas / Dolor -->
+    <section class="section section--alt" id="dolores">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>¿Facturas a mano? ¿Inventario desorganizado? ¿Sin reportes? ¿Errores humanos?</h2>
+          <p class="muted">
+            Si algo de esto te pasa, es momento de ordenar tu operación. Dejar hojas de cálculo sueltas y un sistema “a medias”
+            implica pérdida de tiempo, diferencias de stock y decisiones sin números.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <h3>Menos trabajo repetido</h3>
+            <p>
+              Automatizar procesos supone que dejás de cargar todo dos veces y reducís errores típicos (precios, stock, comprobantes).
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Más control</h3>
+            <p>
+              Tener inventario, clientes y movimientos ordenados implica poder seguir el negocio con un criterio consistente.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Decisiones con datos</h3>
+            <p>
+              Sin reportes, terminás decidiendo “a ojo”. Con informes claros, sabés qué vender, qué comprar y qué ajustar.
+            </p>
+          </article>
+        </div>
+
+        <div style="margin-top:16px" class="ctaBanner reveal">
+          <div>
+            <h3>Dejá de luchar con tu sistema actual</h3>
+            <p>Te lo dejo configurado para que funcione en la práctica. Vos vendés. Yo ordeno el sistema.</p>
+          </div>
+          <a class="btn btn--ghost"
+             href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20ordenar%20mi%20facturaci%C3%B3n%20y%20gesti%C3%B3n%20con%20TSistemas"
+             target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué hago -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Qué hago en TSistemas</h2>
+          <p class="muted">
+            No vendo “solo un sistema”: vendo <strong>implementación</strong>. Esto requiere configurar bien, probar y dejar un flujo usable.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <h3>Implementación y puesta en marcha</h3>
+            <p>
+              Configuración inicial y estructura para operar. Implica dejar el flujo armado para trabajar sin fricción.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Orden + carga base</h3>
+            <p>
+              Te ayudo a organizar productos/servicios y clientes. Si ya tenés datos, los adaptamos para importarlos.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Guía y soporte</h3>
+            <p>
+              Acompañamiento en el uso real. La meta no es “tenerlo”, sino usarlo bien y sostenerlo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solución: “En un solo lugar…” -->
+    <section class="section" id="solucion">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <span class="eyebrow">EL SISTEMA IDEAL</span>
+          <h2>En un solo lugar, lo que tu negocio necesita</h2>
+          <p class="muted">
+            Esto es lo que vas a poder resolver con la implementación: facturar, controlar stock y ver reportes para operar con claridad.
+          </p>
+        </div>
+
+        <div class="systemGrid">
+          <article class="systemItem reveal">
+            <div class="systemMark">01</div>
+            <h3>Facturación electrónica</h3>
+            <p>
+              Factura A, B, C, E y proforma. Emisión manual o masiva (por lote), según tu volumen.
+            </p>
+          </article>
+
+          <article class="systemItem reveal">
+            <div class="systemMark">02</div>
+            <h3>Integra tus canales de venta</h3>
+            <p>
+              Sincronizá stock y ventas de tus canales. Esto reduce carga manual y evita inconsistencias.
+            </p>
+          </article>
+
+          <article class="systemItem reveal">
+            <div class="systemMark">03</div>
+            <h3>Inventario y múltiples depósitos</h3>
+            <p>
+              Registrás compras y monitoreás el inventario disponible. Ideal si trabajás con más de una ubicación.
+            </p>
+          </article>
+
+          <article class="systemItem reveal">
+            <div class="systemMark">04</div>
+            <h3>Reportes e informes fiscales</h3>
+            <p>
+              IVA, ventas, compras, inventario, comisiones y cuenta corriente de clientes para seguimiento real.
+            </p>
+          </article>
+
+          <article class="systemItem reveal">
+            <div class="systemMark">05</div>
+            <h3>Listas de precios y actualizaciones masivas</h3>
+            <p>
+              Creá distintas listas de precios y actualizalas de forma masiva. Útil para mayorista/minorista y promos.
+            </p>
+          </article>
+
+          <article class="systemItem reveal">
+            <div class="systemMark">06</div>
+            <h3>API y desarrollos a medida</h3>
+            <p>
+              Integrar tu sistema o desarrollar algo específico es posible. Lo evaluamos según tu caso.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Por qué elegir -->
+    <section class="section section--alt" id="porque">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>¿Por qué elegir esta solución?</h2>
+          <p class="muted">
+            Porque necesitás un flujo que funcione. Cuando el sistema está bien configurado, la operación se vuelve predecible.
+          </p>
+        </div>
+
+        <ul class="whyList reveal">
+          <li>Facturación electrónica completa</li>
+          <li>Presupuestos personalizados</li>
+          <li>Envío de facturas por WhatsApp y Mail</li>
+          <li>Gestión de inventario y sucursales</li>
+          <li>Reportes de clientes e informes fiscales</li>
+          <li>Integración con canales de venta y pagos</li>
+          <li>Facturación por lote (masiva)</li>
+          <li>Migración guiada de productos y clientes</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Cómo trabajo</h2>
+          <p class="muted">
+            Proceso simple, directo y entendible. Lo importante es que sepas qué pasa en cada paso.
+          </p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__n">1</div>
+            <div>
+              <div class="step__t">Elegís un plan</div>
+              <div class="muted">Según tu volumen y el nivel de acompañamiento.</div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__n">2</div>
+            <div>
+              <div class="step__t">Pagás por Mercado Pago</div>
+              <div class="muted">Link directo, sin vueltas.</div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__n">3</div>
+            <div>
+              <div class="step__t">Me enviás el comprobante</div>
+              <div class="muted">Así acelero el inicio y coordinamos.</div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__n">4</div>
+            <div>
+              <div class="step__t">Activación + guía</div>
+              <div class="muted">Configuración, pruebas y arranque operativo.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Planes</h2>
+          <p class="muted">Pagás online y coordinamos la activación. Links directos a Mercado Pago.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan reveal">
+            <div class="plan__top plan__top--magenta">
+              <h3>Plan Básico</h3>
+              <p>Para empezar con lo esencial.</p>
+            </div>
+            <div class="plan__body">
+              <div class="price">$280.000 <span>/ mes</span></div>
+              <ul class="ticks">
+                <li>Implementación inicial</li>
+                <li>Configuración base</li>
+                <li>Guía de arranque</li>
+                <li>Soporte estándar</li>
+              </ul>
+
+              <a class="btn btn--primary btn--full" href="https://mpago.la/1BsCMpn" target="_blank" rel="noopener">
+                Pagar Básico
+              </a>
+
+              <a class="link"
+                 href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20pagu%C3%A9%20el%20Plan%20B%C3%A1sico%20de%20TSistemas%20y%20quiero%20coordinar%20activaci%C3%B3n"
+                 target="_blank" rel="noopener">Ya pagué → coordinar</a>
+            </div>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <div class="ribbon">Más elegido</div>
+            <div class="plan__top plan__top--dark">
+              <h3>Plan Pro</h3>
+              <p>Para negocios con más movimiento.</p>
+            </div>
+            <div class="plan__body">
+              <div class="price">$320.000 <span>/ mes</span></div>
+              <ul class="ticks">
+                <li>Implementación + ajustes</li>
+                <li>Revisión de flujo de trabajo</li>
+                <li>Soporte prioritario</li>
+                <li>Seguimiento en el arranque</li>
+              </ul>
+
+              <a class="btn btn--primary btn--full" href="https://mpago.la/1PceV1a" target="_blank" rel="noopener">
+                Pagar Pro
+              </a>
+
+              <a class="link"
+                 href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20pagu%C3%A9%20el%20Plan%20Pro%20de%20TSistemas%20y%20quiero%20coordinar%20activaci%C3%B3n"
+                 target="_blank" rel="noopener">Ya pagué → coordinar</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="ctaBanner reveal" style="margin-top:16px">
+          <div>
+            <h3>¿Necesitás algo a medida?</h3>
+            <p>
+              Integraciones y funcionalidades específicas para tu negocio. Lo vemos y te paso una propuesta.
+            </p>
+          </div>
+          <a class="btn btn--ghost"
+             href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20necesito%20algo%20a%20medida%20para%20TSistemas.%20%C2%BFLo%20vemos%3F"
+             target="_blank" rel="noopener">Agendar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="section section--alt">
+      <div class="container">
+        <div class="about reveal">
+          <div>
+            <h2>Hola, soy Tatiana</h2>
+            <p class="muted">
+              Soy analista de sistemas y creé <strong>TSistemas</strong> para ayudar a negocios a ordenar facturación y gestión.
+              Mi enfoque es práctico: definir lo mínimo necesario, configurarlo bien, probarlo y dejarte un proceso que puedas sostener.
+              Eso requiere método, no “parches”.
+            </p>
+            <div class="about__actions">
+              <a class="btn btn--primary"
+                 href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20que%20me%20recomiendes%20un%20plan%20de%20TSistemas"
+                 target="_blank" rel="noopener">Hablemos</a>
+              <a class="btn btn--ghost" href="mailto:tatuusosaa06@gmail.com">Enviar email</a>
+            </div>
+          </div>
+
+          <div class="card aboutCard reveal">
+            <h3>Qué te llevás</h3>
+            <ul class="ticks">
+              <li>Arranque guiado</li>
+              <li>Configuración clara</li>
+              <li>Orden para operar</li>
+              <li>Soporte por WhatsApp</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Preguntas frecuentes</h2>
+          <p class="muted">Respuestas claras, sin tecnicismos innecesarios.</p>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>¿Para qué sirven las integraciones de Mercado Libre, Tiendanube y Mercado Pago?</summary>
+            <div class="faq__content">
+              Sirven para <strong>sincronizar ventas, cobros y stock</strong> con el sistema. En la práctica implica que podés traer operaciones
+              y facturarlas más rápido, evitando cargar todo manual. Además, el stock se mantiene más consistente entre canales.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Puedo hacer facturas proforma?</summary>
+            <div class="faq__content">
+              Sí. Podés emitir comprobantes <strong>A, B, C</strong> y también <strong>proforma</strong> según tu necesidad.
+              Esto se usa mucho para presupuestos formales antes de confirmar la venta.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Qué tipos de reportes puedo ver?</summary>
+            <div class="faq__content">
+              Vas a poder consultar reportes como: beneficio (ganancia/pérdida), compras y ventas, reporte de IVA,
+              informes de proveedores y clientes, stock, ajustes de stock, inventario, compras por producto, ventas por producto,
+              pagos de compras, pagos de ventas, gastos y seguimiento general. La idea es que tengas números para decidir, no intuición.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Cómo puedo migrar o importar mis productos, clientes y proveedores?</summary>
+            <div class="faq__content">
+              Si ya tenés datos en Excel u otro sistema, los ordenamos y los importamos.
+              La migración supone adaptar columnas y formatos para que entren sin errores.
+              Si preferís, también puedo ayudarte a cargar una base mínima para arrancar rápido.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Qué es la API y para qué sirve?</summary>
+            <div class="faq__content">
+              La API permite que otros sistemas se conecten para utilizar funcionalidades (por ejemplo: facturación electrónica).
+              Esto habilita integraciones y desarrollos a medida. Si necesitás que “hable” con otra plataforma, lo evaluamos.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Qué tipos de impuestos incluye para compras y ventas?</summary>
+            <div class="faq__content">
+              Se pueden incluir impuestos nacionales (por ejemplo <strong>IVA</strong>), provinciales y municipales, impuestos internos,
+              <strong>IIBB</strong> (Ingresos Brutos), percepciones de IVA e IIBB y otras percepciones según el caso.
+              La configuración depende de tu situación fiscal y del tipo de operación.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Qué pasa después de pagar?</summary>
+            <div class="faq__content">
+              Me enviás el comprobante por WhatsApp y coordinamos la activación.
+              Luego hacemos configuración, pruebas y te dejo una guía para operar.
+            </div>
+          </details>
+        </div>
+
+        <div style="margin-top:18px; text-align:center" class="reveal">
+          <a class="btn btn--primary" href="#planes">Ver planes</a>
+          <a class="btn btn--ghost" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <div class="contact reveal">
+          <div>
+            <h2>Contacto</h2>
+            <p class="muted">
+              Si querés que te recomiende un plan, decime: rubro, cuántas ventas tenés por mes y si usás canales (ML / Tiendanube).
+              Con eso te digo qué conviene y por qué.
+            </p>
+          </div>
+
+          <div class="contact__cards">
+            <a class="contactCard"
+               href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20TSistemas%20y%20los%20planes"
+               target="_blank" rel="noopener">
+              <div class="contactCard__t">WhatsApp</div>
+              <div class="contactCard__v">+54 9 3549 528413</div>
+              <div class="contactCard__m">Respuesta rápida</div>
+            </a>
+
+            <a class="contactCard" href="mailto:tatuusosaa06@gmail.com">
+              <div class="contactCard__t">Email</div>
+              <div class="contactCard__v">tatuusosaa06@gmail.com</div>
+              <div class="contactCard__m">Consultas detalladas</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted">© <span id="year"></span> TSistemas · Tatiana</div>
+        <a class="link" href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // año
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // menú móvil
+    const burger = document.getElementById("burger");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const overlay = document.getElementById("overlay");
+
+    function openMenu(){
+      mobileMenu.hidden = false;
+      overlay.hidden = false;
+      requestAnimationFrame(() => {
+        mobileMenu.classList.add("is-open");
+        overlay.classList.add("is-open");
+      });
+      burger.setAttribute("aria-expanded","true");
+      document.body.classList.add("no-scroll");
+    }
+    function closeMenu(){
+      mobileMenu.classList.remove("is-open");
+      overlay.classList.remove("is-open");
+      burger.setAttribute("aria-expanded","false");
+      document.body.classList.remove("no-scroll");
+      setTimeout(() => {
+        mobileMenu.hidden = true;
+        overlay.hidden = true;
+      }, 160);
+    }
+
+    burger.addEventListener("click", () => {
+      const isOpen = burger.getAttribute("aria-expanded")==="true";
+      isOpen ? closeMenu() : openMenu();
+    });
+    overlay.addEventListener("click", closeMenu);
+    mobileMenu.addEventListener("click", (e) => {
+      if (e.target.classList.contains("mobileMenu__link")) closeMenu();
+    });
+
+    // animaciones al scrollear
+    const els = document.querySelectorAll(".reveal");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          en.target.classList.add("is-visible");
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    els.forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
